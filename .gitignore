@@ -1,0 +1,17 @@
+# Virtualenv
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local data & debug
+data/
+*.csv
+debug_*.html
+debug_*.png
+
+# Env files (keep only example)
+.env

@@ -1,0 +1,3 @@
+DATA = "DATA"
+ERROR = "ERROR"
+END = "END"

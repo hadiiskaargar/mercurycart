@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.26.0"]
+build-backend = "hatchling.build"
+
+
+[project]
+name = "mercurycart"
+version = "0.1.1"
+description = "MercuryCart — eBay MVP (Level‑1 anti‑bot)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+"requests>=2.32",
+"pydantic>=2.7",
+"pydantic-settings>=2.2",
+"beautifulsoup4>=4.12",
+"lxml>=5.2",
+"typer>=0.12",
+"rich>=13.7",
+"pandas>=2.2",
+"pyarrow>=16.0",
+]
+
+
+[project.scripts]
+mercurycart = "mercurycart.cli:app"
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["mercurycart"]
